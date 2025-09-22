@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regestration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <div>
+            <label for="username">Username</label>
+            <input type="text" required placeholder="Please insert username">
+        </div> 
+        <div>
+            <label for="password">Password</label>
+            <input type="password" required placeholder="Please insert password">
+        </div>
+         <div>
+            <label for="email">Username</label>
+            <input type="text" required placeholder="Please insert Email/Gmail">
+        </div>
+        <div>
+            <label for="phone">PhoneNumber</label>
+            <input type="text" required placeholder="Please insert your phone number">
+        </div>
+       <div>
+        <label for="gender">gender</label> 
+        <div > 
+            <input type="radio" id="male">
+            <label for="male" class="inline-label">Male</label >
+        </div>
+       <div > 
+            <input type="radio" id="female">
+            <label for="female"class="inline-label">Female</label>
+        </div>
+        
+       <div>
+        <label for="Arival Date">Arrival Date</label>
+        <input type="date" id="date" name="Arrival date">
+       </div>
+       <div>
+        <label for="Departure Date">Departure Date</label>
+        <input type="date" id="date" name="Departure date">
+       </div>
+       <div>
+        <label for="passport">Passport</label>
+        <input type="file" id="file" name="file">
+       </div>
+       <div>
+        <label for="Citys">Wich location would you like to go to? </label>
+        <select id="Citys" name="citys">
+            <option> Select a City</option>
+            
+            <Option value="Cairo">Cairo</Option>
+            <Option value="Luxor">Luxor</Option>
+            <Option value="Giza">Giza</Option>
+            <Option value="Alexandrea">Alexandrea</Option>
+            <Option value="Aswan">Aswan</Option>
+        </select>
+
+       </div>
+       <div>
+        <label for="Service Providance"> Choose what you need from the folowig available services we can provide</label>
+       </div>
+       <div>
+         <input type="checkbox" name="Airline tikets" id="Airline tikets">
+         <label for="Airline tikets" class="inline input" >Airline tikets</label>
+       
+       </div>
+       <div>
+         <input type="checkbox" name="Rental Car" class="inline input" id="Rental Car">
+         <label for="Rental Car">Rental Car</label>
+         
+       </div>
+       <div>
+         <input type="checkbox" name="Hotel Reservation" class="inline input" id="Hotel Reservation">
+         <label for="Hotel Reservation">Hotel Reservation</label>
+         
+       </div>
+       
+       </div>
+       <input type="submit" value="Submit ">
+       
+        <input type="reset" value="Reset">
+    
+
+       
+       
+    </form>
+</body>
+
+</html>
